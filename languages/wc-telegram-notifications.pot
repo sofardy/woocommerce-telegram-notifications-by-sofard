@@ -1,0 +1,126 @@
+# Copyright (C) 2025 WooCommerce Telegram Notifications
+# This file is distributed under the same license as the WooCommerce Telegram Notifications package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Telegram Notifications 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-01-01 12:00+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WordPress\n"
+"X-Domain: wc-telegram-notifications\n"
+
+#: includes/admin-page.php:16
+msgid "Настройки сохранены!"
+msgstr ""
+
+#: includes/admin-page.php:33
+msgid "Настройки Telegram Bot"
+msgstr ""
+
+#: includes/admin-page.php:42
+msgid "Включить уведомления"
+msgstr ""
+
+#: includes/admin-page.php:50
+msgid "Включить или отключить отправку уведомлений в Telegram"
+msgstr ""
+
+#: includes/admin-page.php:55
+msgid "Token бота"
+msgstr ""
+
+#: includes/admin-page.php:65
+msgid "Получите токен у"
+msgstr ""
+
+#: includes/admin-page.php:71
+msgid "Chat ID"
+msgstr ""
+
+#: includes/admin-page.php:81
+msgid "ID группы или чата, куда отправлять уведомления. Для групп начинается с -100"
+msgstr ""
+
+#: includes/admin-page.php:83
+msgid "Можно получить через"
+msgstr ""
+
+#: includes/admin-page.php:89
+msgid "Отправлять уведомления для статусов"
+msgstr ""
+
+#: includes/admin-page.php:99
+msgid "Выберите статусы заказов, при изменении на которые будут отправляться уведомления"
+msgstr ""
+
+#: includes/admin-page.php:108
+msgid "Сохранить настройки"
+msgstr ""
+
+#: includes/admin-page.php:114
+msgid "Проверить подключение"
+msgstr ""
+
+#: includes/admin-page.php:121
+msgid "Инструкция по настройке"
+msgstr ""
+
+#: includes/admin-page.php:123
+msgid "1. Создание бота"
+msgstr ""
+
+#: includes/admin-page.php:125
+msgid "Откройте Telegram и найдите"
+msgstr ""
+
+#: includes/admin-page.php:126
+msgid "Отправьте команду"
+msgstr ""
+
+#: includes/admin-page.php:127
+msgid "Придумайте имя для бота и username (должен заканчиваться на bot)"
+msgstr ""
+
+#: includes/admin-page.php:128
+msgid "Скопируйте полученный токен и вставьте в поле выше"
+msgstr ""
+
+#: includes/admin-page.php:131
+msgid "2. Получение Chat ID"
+msgstr ""
+
+#: includes/admin-page.php:133
+msgid "Создайте группу в Telegram или используйте существующую"
+msgstr ""
+
+#: includes/admin-page.php:134
+msgid "Добавьте созданного бота в группу и дайте ему права администратора"
+msgstr ""
+
+#: includes/admin-page.php:135
+msgid "Для получения Chat ID используйте"
+msgstr ""
+
+#: includes/admin-page.php:136
+msgid "Перешлите любое сообщение из группы боту @userinfobot"
+msgstr ""
+
+#: includes/admin-page.php:137
+msgid "Скопируйте Chat ID и вставьте в поле выше"
+msgstr ""
+
+#: includes/admin-page.php:140
+msgid "3. Тестирование"
+msgstr ""
+
+#: includes/admin-page.php:141
+msgid "После ввода токена и Chat ID нажмите кнопку \"Проверить подключение\" для проверки настроек."
+msgstr ""
+
+#: woocommerce-telegram-notifications.php:147
+msgid "Telegram Уведомления"
+msgstr ""
